@@ -1,0 +1,48 @@
+ #style{
+    background-image: url('./pexels-picjumbocom-196658.jpg');
+    object-fit: cover;
+    background-size: cover;      
+    
+ }
+ #btn{
+    display: inline-flex;
+    justify-content: center;
+
+    width: fit-content;
+    /* justify-content: center; */
+    background-color: skyblue;
+    border: 0px solid red;
+    border-radius: 10px; 
+    width: 370px;
+    margin-bottom: 10px;
+    color: black;
+    
+    
+  } 
+  #img{
+   background-color: red;
+   border-radius: 30px;
+   width: 250px;
+   margin-top: 50px;
+   margin-left: 50px;
+  }
+  #text{
+   padding-top: 50px;
+   margin-left: 40px;
+
+   
+  }
+  #user{
+   padding: 10px;
+   margin: 10px;
+   display: flex;
+   white-space: 2px;
+   align-items: center;
+   justify-content: center;
+  }
+
+
+
+  /* this is for owl surcle */
+
+  

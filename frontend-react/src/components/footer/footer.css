@@ -1,0 +1,36 @@
+
+.team-items{
+    width: 400px;
+    height: 400px;
+    display: flex;
+    flex-flow: row-reverse wrap;
+    flex-direction: row;
+    margin: 20px;
+    
+}
+.card {
+    
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    max-width: 400px;
+    margin: auto;
+    text-align: center;
+    font-family: arial;
+    
+  }
+  .card img{
+    padding-top: 20px; 
+    border-radius: 15px;
+    
+  }
+  
+  .title {
+    color: grey;
+    font-size: 16px;
+  }
+  
+  
+  a {
+    text-decoration: none;
+    /* font-size: 20px; */
+    color: black;
+  }

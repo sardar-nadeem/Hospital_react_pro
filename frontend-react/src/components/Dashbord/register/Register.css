@@ -1,0 +1,27 @@
+#style{
+    padding: 100px;
+    background-image: url('./pexels-pixabay-158385.jpg');
+    object-fit: cover;
+    background-size: cover;
+    height: 663px;
+}
+#dashbord{
+    border: 2px solid skyblue;
+    border-radius: 10px;
+    width: 400px;
+}
+
+#image{
+    display: flex;
+    margin: 5px;
+    border-radius: 10px;
+
+}
+#image:hover {
+    border: 3px solid skyblue;
+    transition: 0.5s;
+    
+}
+#team{
+    margin: 10px;
+}
