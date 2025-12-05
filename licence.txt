@@ -1,0 +1,7 @@
+ have to use your password for email  in server.js email section
+ 
+ you have to use the main database to work
+
+ for login admin user u can use name: sardar password:123123
+
+  
